@@ -8,12 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+Node;Always+Learning;Open+Source+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
-
 ---
 ## 🙋 About Me
 
