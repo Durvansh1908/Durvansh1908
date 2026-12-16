@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Building+LocoGro+%26+DevSpace;Turning+ideas+into+real+software;Making+the+world+more+peaceful" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Student;Building+LocoGro+%26+DevSpace;Turning+ideas+into+real+software;Making+the+world+more+peaceful" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,23 +23,24 @@
 
 | Project | Description | Stack | Status |
 |---|---|---|---|
-| 🛒 [LocoGro](https://github.com/Durvansh1908/locogro) | WhatsApp-first AI operating system for Indian Kirana stores, with a Hindi/Hinglish voice POS, OCR invoice digitizing and expiry management | TypeScript | 🔨 In Progress |
-| 🧩 [DevSpace](https://github.com/Durvansh1908/devspace) | All-in-one collaborative desktop IDE for student dev teams: editor, voice and accountability in one app | TypeScript | 🔨 In Progress |
-| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | 🔨 In Progress |
+| 🛒 [LocoGro](https://github.com/Durvansh1908/locogro) | WhatsApp-first AI operating system for Indian Kirana stores, with a Hindi/Hinglish voice POS, OCR invoice digitizing and expiry management | TypeScript, MongoDB | ✅ Live: [Demo](https://locogro.vercel.app/demo?mode=demo) |
+| 🧩 [DevSpace](https://github.com/Durvansh1908/devspace) | All-in-one collaborative desktop IDE for student dev teams: editor, voice and accountability in one app | TypeScript | 🔨 In development |
+| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | 🎓 Group project |
+
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages:**
-<img src="https://skillicons.dev/icons?i=ts,js,html,css" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,html,css" />
 
-**Frontend:** 
+**Frontend:**
 <img src="https://skillicons.dev/icons?i=react,tailwind" />
 
-**Backend & Database:** 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+**Backend & Database:**
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,vercel" />
 
-**Tools:** 
+**Tools:**
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 ---
@@ -61,4 +62,4 @@
 
 ---
 
-<p align="center"><i>"Its never too late to do something"</i></p>
+<p align="center"><i>"It's never too late to do something."</i></p>
