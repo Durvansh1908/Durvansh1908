@@ -25,19 +25,22 @@
 |---|---|---|---|
 | 🛒 [LocoGro](https://github.com/Durvansh1908/locogro) | WhatsApp-first AI operating system for Indian Kirana stores, with a Hindi/Hinglish voice POS, OCR invoice digitizing and expiry management | TypeScript | 🔨 In Progress |
 | 🧩 [DevSpace](https://github.com/Durvansh1908/devspace) | All-in-one collaborative desktop IDE for student dev teams: editor, voice and accountability in one app | TypeScript | 🔨 In Progress |
-| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | ✅ Final-year project |
-
+| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | 🔨 In Progress |
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:** <img src="https://skillicons.dev/icons?i=ts,js,html,css" />
+**Languages:**
+<img src="https://skillicons.dev/icons?i=ts,js,html,css" />
 
-**Frontend:** <img src="https://skillicons.dev/icons?i=react,tailwind" />
+**Frontend:** 
+<img src="https://skillicons.dev/icons?i=react,tailwind" />
 
-**Backend & Database:** <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+**Backend & Database:** 
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 
-**Tools:** <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+**Tools:** 
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 ---
 
