@@ -4,6 +4,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Building+LocoGro+%26+DevSpace;Turning+ideas+into+real+software;Making+the+world+more+peaceful" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+Node;Always+Learning;Open+Source+Enthusiast" alt="Typing SVG" />
   </a>
 </p>
@@ -50,8 +56,8 @@
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Durvansh1908-181717?style=for-the-badge&logo=github)](https://github.com/Durvansh1908)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/durvansh-chogale/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durvanshchogale@gmail.com)
 
 ---
 
