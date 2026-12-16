@@ -9,12 +9,13 @@
 </p>
 
 ---
+
 ## 🙋 About Me
 
 - 🔭 Building **LocoGro**, **DevSpace** and **EventoEMS**
 - 🌱 Learning **Machine Learning, Real-time Systems and System Design**
 - 👯 Looking to collaborate on **projects that solve real-world problems and make a difference**
-- ⚡ Fun fact: I turn "what if..." into `git commit`
+- ⚡ Fun fact: **I turn 'what if' into 'git commit'**
 
 ---
 
@@ -24,17 +25,19 @@
 |---|---|---|---|
 | 🛒 [LocoGro](https://github.com/Durvansh1908/locogro) | WhatsApp-first AI operating system for Indian Kirana stores, with a Hindi/Hinglish voice POS, OCR invoice digitizing and expiry management | TypeScript | 🔨 In Progress |
 | 🧩 [DevSpace](https://github.com/Durvansh1908/devspace) | All-in-one collaborative desktop IDE for student dev teams: editor, voice and accountability in one app | TypeScript | 🔨 In Progress |
-| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | 🔨 In Progress |
+| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | ✅ Final-year project |
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,html,css,git,github" />
-</p>
+**Languages:** <img src="https://skillicons.dev/icons?i=ts,js,html,css" />
 
-<!-- Find more icon names at skillicons.dev. Only keep what you use. -->
+**Frontend:** <img src="https://skillicons.dev/icons?i=react,tailwind" />
+
+**Backend & Database:** <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+
+**Tools:** <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 ---
 
@@ -50,9 +53,9 @@
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Durvansh1908-181717?style=for-the-badge&logo=github)](https://github.com/Durvansh1908)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/[YOUR-LINKEDIN-ID](https://www.linkedin.com/in/durvansh-chogale/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/durvansh-chogale/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durvanshchogale@gmail.com)
 
 ---
 
-<p align="center"><i>"It's never too late to do something"</i></p>
+<p align="center"><i>"Its never too late to do something"</i></p>
