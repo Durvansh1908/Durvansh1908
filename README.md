@@ -50,7 +50,7 @@
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Durvansh1908-181717?style=for-the-badge&logo=github)](https://github.com/Durvansh1908)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/durvansh-chogale/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/[YOUR-LINKEDIN-ID](https://www.linkedin.com/in/durvansh-chogale/))
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durvanshchogale@gmail.com)
 
 ---
