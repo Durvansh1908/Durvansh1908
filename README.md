@@ -1,36 +1,58 @@
 <h1 align="center">Hey, I'm Durvansh 👋</h1>
-<p align="center">
-  <b>[Your role, e.g. Full-stack developer / CS student]</b> building [what you care about]
-</p>
+
+<h3 align="center">Turning real-world problems into software, for a more peaceful world 💭</h3>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+Node;Always+Learning;Open+Source+Enthusiast" alt="Typing SVG" />
+  </a>
+</p>
+
+---
+## 🙋 About Me
+
+- 🔭 Building **LocoGro**, **DevSpace** and **EventoEMS**
+- 🌱 Learning **Machine Learning, Real-time Systems and System Design**
+- 👯 Looking to collaborate on **projects that solve real-world problems and make a difference**
+- ⚡ Fun fact: I turn "what if..." into `git commit`
+
+---
+
+## 🚀 Projects
+
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| 🛒 [LocoGro](https://github.com/Durvansh1908/locogro) | WhatsApp-first AI operating system for Indian Kirana stores, with a Hindi/Hinglish voice POS, OCR invoice digitizing and expiry management | TypeScript | 🔨 In Progress |
+| 🧩 [DevSpace](https://github.com/Durvansh1908/devspace) | All-in-one collaborative desktop IDE for student dev teams: editor, voice and accountability in one app | TypeScript | 🔨 In Progress |
+| 🎟️ [EventoEMS](https://github.com/Durvansh1908/Eventor) | MERN-stack campus event management system for planning, registration and ticket booking | MERN | 🔨 In Progress |
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,html,css,git,github" />
+</p>
+
+<!-- Find more icon names at skillicons.dev. Only keep what you use. -->
+
+---
+
+## 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Durvansh1908&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Durvansh1908&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-### 🔭 What I'm up to
-- Building **devspace**, **Eventor** and **locogro**
-- Currently learning Next.js and PostgreSQL
-- Currently learning Data Structures & Algorithms in TypeScript
-- Currently learning Docker and how to deploy full-stack apps
-- Looking for [internships / collaborations / open-source work]
+## 🌐 Connect With Me
 
-### 🛠️ Tech I use
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-<!-- add or remove to match what you really use -->
+[![GitHub](https://img.shields.io/badge/GitHub-Durvansh1908-181717?style=for-the-badge&logo=github)](https://github.com/Durvansh1908)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-### 🚀 Projects
-| Project | What it does | Stack |
-|---|---|---|
-| [**devspace**](https://github.com/Durvansh1908/devspace) | [one line] | TypeScript |
-| [**Eventor**](https://github.com/Durvansh1908/Eventor) | [one line] | JavaScript |
-| [**locogro**](https://github.com/Durvansh1908/locogro) | [one line] | TypeScript |
+---
 
-### 📫 Reach me
-LinkedIn:www.linkedin.com/in/durvansh-chogale
-Email:durvanshchogale@gmail.com
+<p align="center"><i>"It's never too late to do something"</i></p>
